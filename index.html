@@ -6,7 +6,7 @@
     <meta name="description" content="Qihang Cao, Ph.D. student at NTU in Singapore">
     <title>Qihang Cao | Homepage</title>
     <link rel="preconnect" href="https://avatars.githubusercontent.com">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=6f96b0658c">
   </head>
   <body>
     <header class="site-header">
@@ -79,19 +79,29 @@
             I am <strong>Qihang Cao</strong>, a Ph.D. student at
             <a href="https://www.ntu.edu.sg/">Nanyang Technological University (NTU)</a>
             in Singapore. Before that, I received my master's degree from
-            <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University (SJTU)</a>,
-            advised by Prof. Genke Yang.
+            <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University (SJTU)</a>.
           </p>
           <p>
-            I am currently advised by <a href="https://jwbian.net/">Prof. Jiawang Bian</a>.
-            My research interests lie in spatial intelligence and 3D LLMs, with a focus on
-            3D scene understanding, spatial reasoning, and multimodal systems.
+            I am advised by <a href="https://jwbian.net/">Prof. Jiawang Bian</a> and work closely with <a href="https://haozheliu-st.github.io/">Haozhe Liu</a>.
+            My research focuses on 3D scene understanding and spatial reasoning.
           </p>
         </section>
 
         <section id="news" class="section">
           <h2>News</h2>
           <ul class="timeline">
+            <li>
+              <time datetime="2026-12-07">2026.12</time>
+              <span>Released “<a href="https://nvlabs.github.io/Sana/Can-LLMs-Replace-Video-Diffusion/">Can LLMs Replace Video Diffusion Models?</a>” We welcome your thoughts.</span>
+            </li>
+            <li>
+              <time datetime="2026-10">2026.10</time>
+              <span>Released <a href="https://qihangcao.github.io/GeoThinker-Family-Website/#dynthinker">DynThinker</a> for 3D/4D understanding and <a href="https://qihangcao.github.io/GeoThinker-Family-Website/#geothinker-f">GeoThinker-F</a> for fast spatial reasoning.</span>
+            </li>
+            <li>
+              <time datetime="2026-09">2026.09</time>
+              <span>Worked with <a href="https://research.nvidia.com/labs/eai/">NVIDIA’s Efficient AI team</a> on <a href="https://nvlabs.github.io/SoL-Pi/">SoL-Pi</a> (<a href="https://github.com/NVlabs/SoL-Pi">3.7k+ GitHub stars</a>).</span>
+            </li>
             <li><time datetime="2026-06">2026.06</time><span>OneWorld was accepted to ECCV 2026.</span></li>
             <li><time datetime="2026-05">2026.05</time><span>GeoThinker was accepted to ICML 2026.</span></li>
             <li><time datetime="2026-04">2026.04</time><span>Our survey on feed-forward 3D scene modeling was released.</span></li>
@@ -101,65 +111,142 @@
         <section id="publications" class="section">
           <div class="section-heading">
             <h2>Publications</h2>
-            <p>* denotes equal contribution.</p>
+            <p>* Equal contribution · † Core contributor</p>
           </div>
 
-          <article class="publication">
-            <div class="pub-thumb">
-              <span class="pub-label">arXiv</span>
-              <img src="assets/publications/feedforward.png" alt="Feed-Forward 3D Scene Modeling paper figure">
-            </div>
-            <div class="pub-body">
-              <h3><a href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=en&amp;user=oegbT6AAAAAJ&amp;citation_for_view=oegbT6AAAAAJ:UeHWp8X0CEIC">Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective</a></h3>
-              <p class="authors">W Wang*, <strong>Q Cao*</strong>, S Gao*, DY Chen, H Xu, W Bian, S Peng, TJ Cham, and others</p>
-              <p class="venue">arXiv preprint arXiv:2604.14025, 2026</p>
-            </div>
-          </article>
+          <div class="publication-tabs" role="tablist" aria-label="Research areas" hidden>
+            <button type="button" role="tab" id="spatial-tab" aria-controls="spatial-intelligence">Spatial Intelligence</button>
+            <button type="button" role="tab" id="agents-tab" aria-controls="ai-agents">AI Agents</button>
+          </div>
 
-          <article class="publication">
-            <div class="pub-thumb">
-              <span class="pub-label">ECCV</span>
-              <img src="assets/publications/oneworld.png" alt="OneWorld paper figure">
-            </div>
-            <div class="pub-body">
-              <h3><a href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=en&amp;user=oegbT6AAAAAJ&amp;citation_for_view=oegbT6AAAAAJ:qjMakFHDy7sC">OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder</a></h3>
-              <p class="authors">S Gao, Z Wang, <strong>Q Cao</strong>, D Yu, C Wang, T Liu, M Gong, J Bian</p>
-              <p class="venue">ECCV, 2026</p>
-            </div>
-          </article>
+          <section id="spatial-intelligence" class="publication-group" aria-labelledby="spatial-intelligence-title">
+            <h3 id="spatial-intelligence-title">Spatial Intelligence</h3>
+            <article class="publication">
+              <div class="pub-thumb">
+                <span class="pub-label">arXiv</span>
+                <img src="assets/publications/dynthinker.webp" alt="DynThinker answers questions about a kitchen layout and a moving robot, with results across 3D and 4D benchmarks">
+              </div>
+              <div class="pub-body">
+                <h4><a href="https://arxiv.org/abs/2610.20598">DynThinker: Unifying Static 3D and Dynamic 4D Spatial Reasoning</a></h4>
+                <p class="authors"><strong>Q Cao*</strong>, H Li*, Z Guo, S Gao, Z Gao, H Zhang, F He, J Han, H Xu, X Liang, J Bian</p>
+                <p class="venue">
+                  arXiv:2610.20598, 2026
+                  · <a href="https://qihangcao.github.io/GeoThinker-Family-Website/#dynthinker">Project</a>
+                  · <a href="https://github.com/QihangCao/DynThinker">Code</a>
+                  · <a href="https://huggingface.co/lihy285/DynThinker">Weights</a>
+                </p>
+              </div>
+            </article>
 
-          <article class="publication">
-            <div class="pub-thumb">
-              <span class="pub-label">ICML</span>
-              <img src="assets/publications/geothinker.png" alt="GeoThinker paper figure">
-            </div>
-            <div class="pub-body">
-              <h3><a href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=en&amp;user=oegbT6AAAAAJ&amp;citation_for_view=oegbT6AAAAAJ:2osOgNQ5qMEC">Thinking with Geometry: Active Geometry Integration for Spatial Reasoning</a></h3>
-              <p class="authors">H Li*, <strong>Q Cao*</strong>, T Tang, K Xiang, Z Guo, J Han, H Xu, J Bian, X Liang</p>
-              <p class="venue">ICML, 2026</p>
-            </div>
-          </article>
+            <article class="publication">
+              <div class="pub-thumb">
+                <span class="pub-label">arXiv</span>
+                <img src="assets/publications/geothinker-f.webp" alt="GeoThinker-F accuracy on VSI-Bench plotted against inference latency">
+              </div>
+              <div class="pub-body">
+                <h4><a href="https://arxiv.org/abs/2610.20592">GeoThinker-F: Endogenous Predictive World Representations for Fast Spatial Intelligence</a></h4>
+                <p class="authors">H Li*, <strong>Q Cao*</strong>, H Zhou, X Hu, S Chen, Z Guo, K Xiang, Y Nie, T Tang, X Zheng, J Bian, X Liu, X Liang</p>
+                <p class="venue">
+                  arXiv:2610.20592, 2026
+                  · <a href="https://qihangcao.github.io/GeoThinker-Family-Website/#geothinker-f">Project</a>
+                  · <a href="https://github.com/Li-Hao-yuan/GeoThinker">Code</a>
+                  · <a href="https://huggingface.co/lihy285/GeoThinkerF">Weights</a>
+                </p>
+              </div>
+            </article>
 
-          <article class="publication">
-            <div class="pub-thumb">
-              <span class="pub-label">AAAI</span>
-              <img src="assets/publications/objvariant.png" alt="ObjVariantEnsemble paper figure">
-            </div>
-            <div class="pub-body">
-              <h3><a href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=en&amp;user=oegbT6AAAAAJ&amp;citation_for_view=oegbT6AAAAAJ:9yKSN-GCB0IC">ObjVariantEnsemble: Advancing Point Cloud LLM Evaluation in Challenging Scenes with Subtly Distinguished Objects</a></h3>
-              <p class="authors"><strong>Q Cao</strong>, H Chen</p>
-              <p class="venue">AAAI, 2025</p>
-            </div>
-          </article>
+            <article class="publication">
+              <div class="pub-thumb">
+                <span class="pub-label">arXiv</span>
+                <img src="assets/publications/feedforward.png" alt="Feed-Forward 3D Scene Modeling paper figure">
+              </div>
+              <div class="pub-body">
+                <h4><a href="https://arxiv.org/abs/2604.14025">Feed-Forward 3D Scene Modeling: A Problem-Driven Perspective</a></h4>
+                <p class="authors">W Wang*, <strong>Q Cao*</strong>, S Gao*, DY Chen, H Xu, W Bian, S Peng, TJ Cham, C Zheng, A Geiger, J Cai, J Bian, B Zhuang</p>
+                <p class="venue">
+                  arXiv:2604.14025, 2026
+                  · <a href="https://ff3d-survey.github.io/">Project</a>
+                  · <a href="https://github.com/ziplab/Awesome-Feed-Forward-3D">Reading list</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="publication">
+              <div class="pub-thumb">
+                <span class="pub-label">ECCV</span>
+                <img src="assets/publications/oneworld.png" alt="OneWorld paper figure">
+              </div>
+              <div class="pub-body">
+                <h4><a href="https://link.springer.com/chapter/10.1007/978-3-032-37372-4_6">OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder</a></h4>
+                <p class="authors">S Gao*, Z Wang*, <strong>Q Cao</strong>, D Yu, C Wang, T Liu, M Gong, J Bian</p>
+                <p class="venue">
+                  ECCV, 2026
+                  · <a href="https://sensengao.github.io/OneWorld/">Project</a>
+                  · <a href="https://github.com/SensenGao/OneWorld">Code</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="publication">
+              <div class="pub-thumb">
+                <span class="pub-label">ICML</span>
+                <img src="assets/publications/geothinker.png" alt="GeoThinker paper figure">
+              </div>
+              <div class="pub-body">
+                <h4><a href="https://proceedings.mlr.press/v306/li26j.html">Thinking with Geometry: Active Geometry Integration for Spatial Reasoning</a></h4>
+                <p class="authors">H Li*, <strong>Q Cao*</strong>, T Tang, K Xiang, Z Guo, J Han, J Bian, H Xu, X Liang</p>
+                <p class="venue">
+                  ICML, 2026
+                  · <a href="https://li-hao-yuan.github.io/GeoThinker/">Project</a>
+                  · <a href="https://github.com/Li-Hao-yuan/GeoThinker">Code</a>
+                </p>
+              </div>
+            </article>
+
+            <article class="publication">
+              <div class="pub-thumb">
+                <span class="pub-label">AAAI</span>
+                <img src="assets/publications/objvariant.png" alt="ObjVariantEnsemble paper figure">
+              </div>
+              <div class="pub-body">
+                <h4><a href="https://arxiv.org/abs/2412.14837">ObjVariantEnsemble: Advancing Point Cloud LLM Evaluation in Challenging Scenes with Subtly Distinguished Objects</a></h4>
+                <p class="authors"><strong>Q Cao</strong>, H Chen</p>
+                <p class="venue">
+                  AAAI, 2025
+                  · <a href="https://ove-benchmark.github.io/OVE/">Project</a>
+                  · <a href="https://github.com/OVE-Benchmark/OVE">Code</a>
+                </p>
+              </div>
+            </article>
+          </section>
+
+          <section id="ai-agents" class="publication-group" aria-labelledby="ai-agents-title">
+            <h3 id="ai-agents-title">AI Agents</h3>
+            <article class="publication">
+              <div class="pub-thumb">
+                <span class="pub-label">arXiv</span>
+                <img src="assets/publications/sol-pi.webp" alt="Illustration of SoL-Pi's automated search through coding agent harness designs">
+              </div>
+              <div class="pub-body">
+                <h4><a href="https://arxiv.org/abs/2609.20519">SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness</a></h4>
+                <p class="authors">H Liu*, T Ye*, S Gao†, <strong>Q Cao†</strong>, Y Li†, M Zhuge, D Wang, R Zhang, P Luo, J Bian, Lei Zhu, Ligeng Zhu, E Xie, S Han</p>
+                <p class="venue">
+                  arXiv:2609.20519, 2026
+                  · <a href="https://nvlabs.github.io/SoL-Pi/">Project</a>
+                  · <a href="https://github.com/NVlabs/SoL-Pi">Code</a>
+                </p>
+              </div>
+            </article>
+          </section>
         </section>
       </section>
     </main>
 
     <footer class="footer">
       <span>Copyright <span id="year">2026</span> Qihang Cao</span>
-      <span>Last updated: July 2026</span>
+      <span>Last updated: December 2026</span>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261202-tabs"></script>
   </body>
 </html>
